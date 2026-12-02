@@ -3,27 +3,26 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    
+
     <title>Столица земного шара</title>
-    <meta name="description" content=""> 
-    
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <meta
+      name="description"
+      content="Международный васюкинский турнир по шахматам. Поддержите шахматную мысль вместе с Клубом четырёх коней."
+    >
+
+
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-    <!-- Cпрайт для логотипа -->
-    <object type="image/svg+xml" data="images/logo-sprite.svg" style="display: none;"></object>
+    <a class="skip-link" href="#support">Перейти к содержанию</a>
 
     <!-- ================= HEADER ================= -->
-    <header class="header" data-header>
+    <header class="header" id="top">
       <div class="container header__container">
-        
+
         <!-- Логотип -->
-        <a href="/" class="logo logo--squares">
-          <svg class="logo__svg" width="94" height="32" viewBox="36 0 94 32">
-            <use xlink:href="images/logo-sprite.svg#logo"></use>
-          </svg>
+        <a href="#top" class="logo logo--squares" aria-label="Клуб четырёх коней — на главную">
+          <img src="images/logo-sprite.svg" alt="" class="logo__svg" width="94" height="36">
           <span class="logo__text">Клуб <br> четырех коней</span>
         </a>
       </div>
@@ -31,10 +30,10 @@
 
     <!-- ================= ОСНОВНОЕ ================ -->
     <main class="main">
-      <section class="welcome">
+      <section class="welcome" aria-labelledby="welcome-title">
         <div class="container">
             <div class="welcome__part">
-              <h1 class="welcome__title">
+              <h1 class="welcome__title" id="welcome-title">
                 <span class="welcome__title-left">Превратите уездный город</span>
                 <span class="welcome__title-center">в столицу</span>
                 <span class="welcome__title-right">земного шара</span>
@@ -43,78 +42,114 @@
                   Оплатите взнос на телеграммы для организации Международного васюкинского турнира по шахматам
               </p>
               <div class="btn-wrapper">
-                <a href="#!" class="btn btn-pay"><span class="btn__text">Поддержать шахматную мысль</span></a>
-                <a href="#!" class="btn btn-details"><span class="btn__text">Подробнее о турнире</span></a>
+                <a href="#support" class="btn btn-pay"><span class="btn__text">Поддержать шахматную мысль</span></a>
+                <a href="#session" class="btn btn-details"><span class="btn__text">Подробнее о турнире</span></a>
               </div>
             </div>
         </div>
       </section>
 
-      <section class="running-line">
-        <div class="container">
-          <p class="running-line__text">● Дело помощи утопающим — дело рук самих утопающих! ● Шахматы двигают вперед не только культуру, но и экономику! ● Лед тронулся, господа присяжные заседатели!</p>
-          <p class="running-line__text"> ● Дело помощи утопающим — дело рук самих утопающих! ● Шахматы двигают вперед не только культуру, но и экономику! ● Лед тронулся, господа присяжные заседатели! ●</p>
+      <div class="running-line">
+        <div class="running-line__track">
+          <p class="running-line__text">
+            <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+            <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+            <span>Лёд тронулся, господа присяжные заседатели!</span>
+          </p>
+          <p class="running-line__text" aria-hidden="true">
+            <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+            <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+            <span>Лёд тронулся, господа присяжные заседатели!</span>
+          </p>
         </div>
-      </section>
+      </div>
 
-      <section class="lecture"> 
+      <section class="lecture" id="support" aria-labelledby="lecture-title">
         <div class="container">
           <div class="lecture__text">
-            <h3 class="lecture__title">
+            <h2 class="lecture__title" id="lecture-title">
               <span>Чтобы поддержать Международный васюкинский турнир</span>
-              <img src="./images/tourney-chess.png" alt="" class="lecture__img">
+              <img
+                src="images/tourney-chess.png"
+                alt="Участники турнира за шахматной доской"
+                class="lecture__img"
+                width="394"
+                height="250"
+                loading="lazy"
+              >
               <span>посетите лекцию на тему: <strong>«Плодотворная дебютная идея»</strong></span>
-            </h3>
-          </div>     
-        </div> 
+            </h2>
+          </div>
+        </div>
       </section>
 
-      <section class="session"> 
+      <section class="session" id="session" aria-labelledby="session-title">
         <div class="container">
-          <img src="./images/player-face.png" alt="" class="session__img">
+          <div class="session__art">
+            <img
+              src="images/player-face.png"
+              alt="Коллаж: Остап Бендер играет в шахматы"
+              class="session__img"
+              width="529"
+              height="609"
+              loading="lazy"
+            >
+          </div>
           <div class="session__text">
-            <h3 class="session__title">
-                и Сеанс <strong>одновременной игры <br> в шахматы на 160 досках</strong> гроссмейстера О. Бендера
-            </h3>
-            <div class="session__table">
+            <h2 class="session__title" id="session-title">
+                и Сеанс <strong>одновременной игры в шахматы на 160 досках</strong> гроссмейстера О. Бендера
+            </h2>
+            <dl class="session__table">
               <div class="session__table-row">
-                <div class="session__table-field session__table-cell">Место проведения:</div>
-                <div class="session__table-value session__table-cell">Клуб «Картонажник»</div>
+                <dt class="session__table-field session__table-cell">Место проведения:</dt>
+                <dd class="session__table-value session__table-cell">Клуб «Картонажник»</dd>
               </div>
               <div class="session__table-row">
-                <div class="session__table-field session__table-cell">Дата и время мероприятия:</div>
-                <div class="session__table-value session__table-cell">22 июня 1927 г. в 18:00</div>
+                <dt class="session__table-field session__table-cell">Дата и время мероприятия:</dt>
+                <dd class="session__table-value session__table-cell">22 июня 1927 г. в 18:00</dd>
               </div>
               <div class="session__table-row">
-                <div class="session__table-field session__table-cell">Стоимость входных билетов:</div>
-                <div class="session__table-value session__table-cell">20 коп.</div>
+                <dt class="session__table-field session__table-cell">Стоимость входных билетов:</dt>
+                <dd class="session__table-value session__table-cell">20 коп.</dd>
+              </div>
+              <div class="session__table-row session__table-row--inline">
+                <dt class="session__table-field session__table-cell">Плата за игру:</dt>
+                <dd class="session__table-value session__table-cell">50 коп.</dd>
               </div>
               <div class="session__table-row">
-                <div class="session__table-field session__table-cell">Плата за игру:</div>
-                <div class="session__table-value session__table-cell">50 коп.</div>
+                <dt class="session__table-field session__table-cell">Взнос на телеграммы:</dt>
+                <dd class="session__table-value session__table-cell"><del class="crossed">100 руб.</del> 21 руб. 16 коп.</dd>
               </div>
-              <div class="session__table-row">
-                <div class="session__table-field session__table-cell">Взнос на телеграммы:</div>
-                <div class="session__table-value session__table-cell"><span class="crossed">100 руб.</span>21 руб. 16 коп.</div>
-              </div>
-            </div>
+            </dl>
             <p class="session__comment">
                 По всем вопросам обращаться в администрацию к К. Михельсону
             </p>
-          </div>   
-        </div> 
+          </div>
+        </div>
       </section>
 
-      <section class="transformation">
+      <section class="transformation" aria-labelledby="transformation-title">
         <div class="container">
             <div class="transformation__text">
-              <h2 class="transformation__title">
+              <h2 class="transformation__title" id="transformation-title">
                   Этапы преображения <br> Васюков
                   <span class="transformation__comment">Будущие источники обогащения васюкинцев</span>
               </h2>
             </div>
-            <img src="./images/plane.png" alt="" class="transformation__img">
-            <div class="transformation-list">
+            <img
+              src="images/plane.png"
+              alt=""
+              class="transformation__img"
+              width="401"
+              height="235"
+              loading="lazy"
+            >
+            <div
+              class="transformation-list"
+              tabindex="0"
+              aria-roledescription="карусель"
+              aria-label="Этапы преображения Васюков"
+            >
               <div id="transformation-list" class="transformation-list__slides">
                 <div class="transformation-list__group group-1_2">
                   <div class="transformation-list__card">
@@ -142,7 +177,7 @@
                     <p class="transformation-list__desc">Размещение гаражей для гостевого автотранспорта</p>
                   </div>
                 </div>
-                <div class="transformation-list__group">
+                <div class="transformation-list__group group-6">
                   <div class="transformation-list__card">
                     <div class="transformation-list__number">6</div>
                     <p class="transformation-list__desc">Постройка сверхмощной радиостанции для передачи всему миру сенсационных результатов</p>
@@ -158,125 +193,233 @@
             </div>
             <div class="transformation-list__controls">
               <div class="transformation-list__slider-buttons">
-                <div id="transformation__prev" class="slider-buttons__img">
+                <button
+                  type="button"
+                  id="transformation__prev"
+                  class="slider-buttons__img"
+                  aria-label="Предыдущие этапы"
+                  aria-controls="transformation-list"
+                >
                   <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <circle cx="18" cy="18" r="18" fill="#313131"/>
                     <path d="M22 24L14 18L22 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
-                </div>
+                </button>
                 <div id="transformation-list__controls-points">
-                  <label class="active"></label>
-                  <label></label>
-                  <label></label>
-                  <label></label>
-                  <label></label>
+                  <button
+                    type="button"
+                    class="slider-point active"
+                    data-stage-index="0"
+                    aria-label="Слайд этапов 1"
+                    aria-controls="transformation-list"
+                    aria-current="true"
+                  ></button>
+                  <button
+                    type="button"
+                    class="slider-point"
+                    data-stage-index="1"
+                    aria-label="Слайд этапов 2"
+                    aria-controls="transformation-list"
+                  ></button>
+                  <button
+                    type="button"
+                    class="slider-point"
+                    data-stage-index="2"
+                    aria-label="Слайд этапов 3"
+                    aria-controls="transformation-list"
+                  ></button>
+                  <button
+                    type="button"
+                    class="slider-point"
+                    data-stage-index="3"
+                    aria-label="Слайд этапов 4"
+                    aria-controls="transformation-list"
+                  ></button>
+                  <button
+                    type="button"
+                    class="slider-point"
+                    data-stage-index="4"
+                    aria-label="Слайд этапов 5"
+                    aria-controls="transformation-list"
+                  ></button>
                 </div>
-                <div id="transformation__next" class="slider-buttons__img">
+                <button
+                  type="button"
+                  id="transformation__next"
+                  class="slider-buttons__img"
+                  aria-label="Следующие этапы"
+                  aria-controls="transformation-list"
+                >
                   <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <circle cx="18" cy="18" r="18" fill="#313131"/>
                     <path d="M14 24L22 18L14 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
-                </div>
+                </button>
               </div>
-          </div>  
+          </div>
         </div>
       </section>
 
-      <section class="participants">
+      <section class="participants" aria-labelledby="participants-title">
         <div class="container">
             <div class="participants__title">
-              <h2 class="participants__text">
+              <h2 class="participants__text" id="participants-title">
                   Участники турнира
               </h2>
-              <div class="participants__slider-buttons for-desktop">
-                <div id="prev1" class="slider-buttons__img">
+              <div class="participants__slider-buttons">
+                <button
+                  type="button"
+                  id="prev1"
+                  class="slider-buttons__img"
+                  data-participants-prev
+                  aria-label="Предыдущие участники"
+                  aria-controls="participants-list"
+                >
                   <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <circle cx="22" cy="22" r="22" fill="#313131"/>
                     <path d="M25 30L17 22L25 14" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
+                </button>
+                <div
+                  class="slider-buttons__content"
+                  id="slider-buttons__content"
+                  aria-live="off"
+                  aria-atomic="true"
+                >
+                  <span data-participants-current>3</span>
+                  <span class="slider-buttons__total"> / 6</span>
                 </div>
-                <div>3 / 6</div>
-                <div id="next1" class="slider-buttons__img">
+                <button
+                  type="button"
+                  id="next1"
+                  class="slider-buttons__img"
+                  data-participants-next
+                  aria-label="Следующие участники"
+                  aria-controls="participants-list"
+                >
                   <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <circle cx="22" cy="22" r="22" fill="#313131"/>
                     <path d="M19 30L27 22L19 14" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
-                </div>
+                </button>
               </div>
             </div>
-            <div class="participants-list">
+            <div
+              class="participants-list"
+              tabindex="0"
+              aria-roledescription="карусель"
+              aria-label="Участники турнира"
+            >
               <div id="participants-list" class="participants-list__slides">
                 <div class="participants-list__card">
-                  <img src="./images/player.png" alt="" class="participants-list__img">
-                  <p class="participants-list__name">Хозе-Рауль Капабланка</p>
+                  <img
+                    src="images/player.png"
+                    alt=""
+                    class="participants-list__img"
+                    width="320"
+                    height="320"
+                    loading="lazy"
+                  >
+                  <h3 class="participants-list__name">Хозе-Рауль Капабланка</h3>
                   <p class="participants-list__desc">Чемпион мира по шахматам</p>
-                  <a href="#!" class="btn">Подробнее</a>
+                  <a href="#session" class="btn">Подробнее</a>
                 </div>
                 <div class="participants-list__card">
-                  <img src="./images/player.png" alt="" class="participants-list__img">
-                  <p class="participants-list__name">Эммануил Ласкер</p>
+                  <img
+                    src="images/player.png"
+                    alt=""
+                    class="participants-list__img"
+                    width="320"
+                    height="320"
+                    loading="lazy"
+                  >
+                  <h3 class="participants-list__name">Эммануил Ласкер</h3>
                   <p class="participants-list__desc">Чемпион мира по шахматам</p>
-                  <a href="#!" class="btn">Подробнее</a>
+                  <a href="#session" class="btn">Подробнее</a>
                 </div>
                 <div class="participants-list__card">
-                  <img src="./images/player.png" alt="" class="participants-list__img">
-                  <p class="participants-list__name">Александр Алехин</p>
+                  <img
+                    src="images/player.png"
+                    alt=""
+                    class="participants-list__img"
+                    width="320"
+                    height="320"
+                    loading="lazy"
+                  >
+                  <h3 class="participants-list__name">Александр Алехин</h3>
                   <p class="participants-list__desc">Чемпион мира по шахматам</p>
-                  <a href="#!" class="btn">Подробнее</a>
+                  <a href="#session" class="btn">Подробнее</a>
                 </div>
                 <div class="participants-list__card">
-                  <img src="./images/player.png" alt="" class="participants-list__img">
-                  <p class="participants-list__name">Арон Нимцович</p>
+                  <img
+                    src="images/player.png"
+                    alt=""
+                    class="participants-list__img"
+                    width="320"
+                    height="320"
+                    loading="lazy"
+                  >
+                  <h3 class="participants-list__name">Арон Нимцович</h3>
                   <p class="participants-list__desc">Чемпион мира по шахматам</p>
-                  <a href="#!" class="btn">Подробнее</a>
+                  <a href="#session" class="btn">Подробнее</a>
                 </div>
                 <div class="participants-list__card">
-                  <img src="./images/player.png" alt="" class="participants-list__img">
-                  <p class="participants-list__name">Рихард Рети</p>
+                  <img
+                    src="images/player.png"
+                    alt=""
+                    class="participants-list__img"
+                    width="320"
+                    height="320"
+                    loading="lazy"
+                  >
+                  <h3 class="participants-list__name">Рихард Рети</h3>
                   <p class="participants-list__desc">Чемпион мира по шахматам</p>
-                  <a href="#!" class="btn">Подробнее</a>
+                  <a href="#session" class="btn">Подробнее</a>
                 </div>
                 <div class="participants-list__card">
-                  <img src="./images/player.png" alt="" class="participants-list__img">
-                  <p class="participants-list__name">Остап Бендер</p>
+                  <img
+                    src="images/player.png"
+                    alt=""
+                    class="participants-list__img"
+                    width="320"
+                    height="320"
+                    loading="lazy"
+                  >
+                  <h3 class="participants-list__name">Остап Бендер</h3>
                   <p class="participants-list__desc">Гроссмейстер</p>
-                  <a href="#!" class="btn">Подробнее</a>
+                  <a href="#session" class="btn">Подробнее</a>
                 </div>
               </div>
             </div>
-            <div class="participants__slider-buttons for-mobile">
-              <div id="prev2" class="slider-buttons__img">
-                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="18" cy="18" r="18" fill="#313131"/>
-                  <path d="M22 24L14 18L22 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-              <div id="slider-buttons__content">1 / 6</div>
-              <div id="next2" class="slider-buttons__img">
-                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="18" cy="18" r="18" fill="#313131"/>
-                  <path d="M14 24L22 18L14 12" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
-            </div>
+
         </div>
       </section>
 
-      <section class="running-line">
-        <div class="container">
-          <p class="running-line__text">Дело помощи утопающим — дело рук самих утопающих! ● Шахматы двигают вперед не только культуру, но и экономику! ● Лед тронулся, господа присяжные заседатели! ● </p>
-          <p class="running-line__text">Дело помощи утопающим — дело рук самих утопающих! ● Шахматы двигают вперед не только культуру, но и экономику! ● Лед тронулся, господа присяжные заседатели! ● </p>
+      <div class="running-line">
+        <div class="running-line__track">
+          <p class="running-line__text">
+            <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+            <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+            <span>Лёд тронулся, господа присяжные заседатели!</span>
+          </p>
+          <p class="running-line__text" aria-hidden="true">
+            <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+            <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+            <span>Лёд тронулся, господа присяжные заседатели!</span>
+          </p>
         </div>
-      </section>
-  
+      </div>
+
     </main>
 
   <!-- ================= FOOTER ================= -->
   <footer class="footer">
     <div class="container">
       <p class="footer__text">Все персонажи, события и цитаты являются вымышленными и не принадлежат создателям сайта. С подробностями можно познакомиться в главе XXXIV романа Ильи Ильфа и Евгения Петрова «Двенадцать стульев».</p>
-    </div> 
-    
-    <script src="js/script.js"></script>
+    </div>
+
+  </footer>
+
+    <script src="js/script.js" defer></script>
   </body>
 </html>
